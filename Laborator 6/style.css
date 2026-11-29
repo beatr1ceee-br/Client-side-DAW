@@ -1,0 +1,187 @@
+
+/* Stilul general al paginii */
+body {
+    background-color: #fff5f7;
+    font-family: Arial, sans-serif;
+    color: #444;
+    margin: 0;
+}
+
+/* Antet */
+header {
+    background-color: #edc5d0;
+    color: #553b45;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Titlurile secțiunilor */
+h2 {
+    color: #9b6075;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Formular */
+.form-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.form-label {
+    font-weight: 600;
+    color: #654b55;
+}
+
+.form-control {
+    border: 1px solid #e8c5d0;
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #d98da5;
+    box-shadow: 0 0 0 0.2rem rgba(217, 141, 165, 0.2);
+}
+
+/* Butonul de adăugare */
+.btn-add {
+    background-color: #d98da5;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-add:hover {
+    background-color: #c87993;
+    color: white;
+}
+
+/* Secțiunea elevilor */
+.students-section {
+    background-color: #fffafa;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.student-count {
+    background-color: #f4dce4;
+    color: #8c536a;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Cardurile elevilor */
+.student-card {
+    background-color: white;
+    border: 1px solid #f0dce3;
+    border-radius: 13px;
+    padding: 22px;
+    height: 100%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.student-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.1);
+}
+
+.student-card h3 {
+    color: #a45f78;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.student-card p {
+    margin-bottom: 9px;
+    color: #555;
+}
+
+/* Butoanele cardurilor */
+.btn-edit {
+    background-color: #e9c5a9;
+    color: #573f30;
+    border: none;
+}
+
+.btn-edit:hover {
+    background-color: #ddb493;
+    color: #573f30;
+}
+
+.btn-delete {
+    background-color: #d98292;
+    color: white;
+    border: none;
+}
+
+.btn-delete:hover {
+    background-color: #c7687b;
+    color: white;
+}
+
+/* Buton ștergere totală */
+.btn-delete-all {
+    background-color: #b9687d;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-delete-all:hover {
+    background-color: #9f5065;
+    color: white;
+}
+
+/* Mesaje */
+.error-message {
+    color: #c03955;
+    font-weight: 600;
+}
+
+.empty-message {
+    text-align: center;
+    color: #a47b89;
+    padding: 30px;
+    font-size: 17px;
+}
+
+/* Footer */
+footer {
+    background-color: #edc5d0;
+    color: #654b55;
+}
+
+/* Adaptare pentru telefoane */
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .form-section,
+    .students-section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}
